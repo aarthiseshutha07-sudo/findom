@@ -1,0 +1,6 @@
+{
+  "name": "Financial Domino",
+  "description": "An interactive global systemic risk and financial contagion stress test simulator featuring real-time risk logs, network contagion mapping, institutional directories, and AI-enabled macroprudential assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

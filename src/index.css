@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Global Bento Grid Theme Settings */
+body, #root, .min-h-screen {
+  background-color: #0A0A0B !important;
+  color: #EDEDEF !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif !important;
+}
+
+/* Bento Card Style Overrides */
+[class*="bg-[#131b2e]"], 
+[class*="bg-[#171f33]"], 
+[class*="bg-[#2d3449]/30"], 
+.bg-\[\#131b2e\]\/60,
+.bg-\[\#131b2e\]\/40,
+.bg-\[\#171f33\] {
+  background-color: #141416 !important;
+  border-color: #232326 !important;
+  border-radius: 24px !important;
+  border-width: 1px !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.44) !important;
+}
+
+/* Handle specific container elements */
+[class*="bg-[#060e20]"], 
+[class*="bg-[#0b1326]"], 
+[class*="bg-[#061026]"], 
+.bg-\[\#060e20\]\/60,
+.bg-\[\#0b1326\]\/80,
+.bg-black\/40 {
+  background-color: #0A0A0B !important;
+}
+
+/* Clean micro borders in Bento theme */
+[class*="border-[#3c4a42]"], 
+[class*="border-[#ffb3ad]"], 
+[class*="border-[#ffb95f]"],
+.border-\[\#3c4a42\]\/30,
+.border-\[\#3c4a42\]\/20,
+.border-\[\#3c4a42\]\/10 {
+  border-color: #232326 !important;
+}
+
+/* Systemic highlights & accents */
+[class*="text-[#4edea3]"], 
+.text-emerald-400 {
+  color: #3B82F6 !important;
+}
+
+/* Text selections & button colors */
+[class*="bg-[#4edea3]"]:not([class*="/10"]):not([class*="/5"]):not([class*="/30"]) {
+  background-color: #3B82F6 !important;
+  color: #0A0A0B !important;
+}
+
+[class*="bg-[#4edea3]/10"], 
+[class*="bg-[#4edea3]/5"] {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+  color: #3B82F6 !important;
+}
+
+/* Secondary subtle elements to match deep metal style */
+.text-\[\#bbcabf\] {
+  color: #707075 !important;
+}
+.text-\[\#dae2fd\] {
+  color: #EDEDEF !important;
+}
+
+/* Specific SVG paths and circle highlights */
+svg path[stroke="#4edea3"] {
+  stroke: #3B82F6 !important;
+}
+svg circle[stroke="#4edea3"] {
+  stroke: #3B82F6 !important;
+}
+circle[style*="78, 222, 163"], circle[style*="rgba(78, 222, 163"], circle[style*="rgba(78,222,163"] {
+  filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.6)) !important;
+}
+
+/* Tag branding style for the system */
+.tag-bento {
+  background: rgba(255,255,255,0.05) !important;
+  padding: 4px 10px !important;
+  border-radius: 6px !important;
+  font-size: 12px !important;
+  color: #707075 !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+/* Custom rounded corners for all input and selection boxes */
+input, select {
+  border-radius: 12px !important;
+  border-color: #232326 !important;
+  background-color: #0A0A0B !important;
+}
+
+
+/* Custom systemic link flow animations */
+@keyframes dash {
+  to {
+    stroke-dashoffset: -80px;
+  }
+}
+
+.connection-line {
+  stroke-dasharray: 10 5;
+  animation: dash 4s linear infinite;
+}
+
+/* Pulse highlight indicators */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom spin for loading vectors */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spin {
+  animation: spin 1.2s linear infinite;
+}
+
+/* Card slide-over slide transition */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Modal scaling intro */
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scale-up {
+  animation: scaleUp 0.2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Visual glassmorphism effects */
+.glass {
+  background: rgba(19, 27, 46, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Clean micro styled scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #060e20;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #2d3449;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #4edea3;
+}
