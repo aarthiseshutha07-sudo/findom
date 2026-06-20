@@ -8,7 +8,7 @@
 
 /* Global Bento Grid Theme Settings */
 body, #root, .min-h-screen {
-  background-color: #0A0A0B !important;
+  background-color: #2563eb !important;
   color: #EDEDEF !important;
   font-family: 'Helvetica Neue', Arial, sans-serif !important;
 }
